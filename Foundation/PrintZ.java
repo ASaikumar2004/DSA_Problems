@@ -1,0 +1,9 @@
+package Foundation;
+
+public class PrintZ {
+	
+	public static void main(String[] args) {
+		System.out.println("****\n  *\n *\n****");
+	}
+
+}
